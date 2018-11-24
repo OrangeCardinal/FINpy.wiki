@@ -2,10 +2,11 @@ The methods in this class largely belong to two categories. The first, are direc
 ## Using core API methods
 
 ### Get a list of available sources
-> fred = FederalReserveEconomicData()
-> api_response = fred.sources()
-> for source in api_response['sources']:
->     source_desc = "ID #{0} - {1}".format(source['id'], source['name'])
->     print(source_desc)
+    fred = FederalReserveEconomicData()
+    api_response = fred.sources()
+    for source in api_response['sources']:
+        print(source.keys())
+        source_desc = "ID #{0} - {1}".format(source['id'], source['name'])
+        print(source_desc)
 
 ### Next
