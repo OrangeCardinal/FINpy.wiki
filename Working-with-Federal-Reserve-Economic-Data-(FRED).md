@@ -10,4 +10,8 @@ The methods in this class largely belong to two categories. The first, are direc
         source_desc = "ID #{0} - {1}".format(source['id'], source['name'])
         print(source_desc)
 
-### Find all 'libor' series 
+### Search for all LIBOR series
+    api_response = fred.series_search('libor')
+    for series in api_response['seriess']:
+        desc = "ID#{0} - {1}".format(series['id'] , series['title'])
+        print(desc)
