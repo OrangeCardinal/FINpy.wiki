@@ -4,7 +4,7 @@ This module holds all functions related to option pricing, and calculating the o
 
     from finpy.options.greeks import price_european_call
 
-## Price a European call 
+## Price a European call (via Black-Scholes-Merton)
     asset_price = 100
     strike      = 90
     risk_free_interest = .05
