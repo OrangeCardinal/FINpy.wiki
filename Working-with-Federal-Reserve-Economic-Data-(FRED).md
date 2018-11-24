@@ -15,3 +15,11 @@ The methods in this class largely belong to two categories. The first, are direc
     for series in api_response['seriess']:
         desc = "ID#{0} - {1}".format(series['id'] , series['title'])
         print(desc)
+### /series/observations - Print out the daily libor rate
+    series_id = "USD6MTD156N"
+    api_response = fred.series(series_id)
+    
+    api_response = fred.series_observations(series_id)
+    print(api_response.keys())
+    for data in api_response['observations']:
+        print(data)
